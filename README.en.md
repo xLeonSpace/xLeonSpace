@@ -1,42 +1,35 @@
 <p align="right">
-  <a href="./README.md">简</a> · <strong>EN</strong>
+  <a href="https://github.com/xLeonSpace">中文</a> · <strong>English</strong>
 </p>
 
-<p align="center">
-  <a href="https://xleon.space/en/">
-    <img src="./assets/banner.svg" alt="Leon / 力扬 — One person, a team of AI" width="100%" />
-  </a>
-</p>
+<a href="https://xleon.space/en/"><img src="./assets/banner.svg" alt="Leon / 力扬 · One person, a team of AI agents" width="100%"></a>
 
-Hi, I'm **Leon** (力扬).
+I'm **Leon Xiong (力扬)**, founder of [LINDOS](https://www.lindos.cn/en/). I build tools that help AI agents understand what's happening in the physical world.
 
-I used to lead product lines of up to 300 people as a product director at a major tech company.  
-Now I build on my own — working on **how to connect the physical world with AI**, and still loving to tinker.
+I used to run a product line with a team of up to 300 people. These days, I often work with a team of AI agents. I break down the work, design the system, and check the results myself.
 
-Most of the day-to-day engineering runs through a team of AI agents while I own the architecture, dispatch tasks, and verify outcomes. The thousands of private contributions on this profile — spanning production systems, companion backends for field hardware, websites, and infrastructure — are built that way.
+### Someone signed for the equipment. Did it arrive?
 
----
+Imagine moving a piece of equipment from warehouse A to warehouse B. Someone at B signed for it, but the last sensor reading places it at A. Which record should an agent trust?
 
-### What I'm Building
+I'd ask **whether the reading came before or after the signature**. An earlier reading could just be stale. A later one would give me a reason to send someone to check.
 
-| Project | Focus | Link |
-| :--- | :--- | :--- |
-| **LINDOS · 瓴渡OS** | Proprietary low-power sensor networks + field agents (**IoT4Agent**), bringing AI into real-world operations. | [lindos.cn](https://www.lindos.cn) |
-| **FyroLab · 驭火LAB** | *Anyone can build.* Open AI recipe library, business hackathons, and enterprise Agent rollouts — plus **HARU**, a deployment runtime in the making. | [fyrolab.com](https://fyrolab.com) |
-| **Hi, Token** | Enterprise AI model API platform: one unified endpoint for text, image, and video models built for stability, security, and cost control. | [hitk.ai](https://hitk.ai) |
-| **LEON'S LENS · 力扬有数** | Short-video column on practical AI lessons and offbeat ideas; currently writing *World Resolution* (《世界分辨率》). | WeChat Channels `力扬有数` |
+At LINDOS, we connect sensor readings with business records. An agent can trace a claim back to its source, see when it was recorded, and check what happened after it took action.
 
----
+[Read the IoT4Agent white paper](https://www.lindos.cn/en/os/whitepaper.html) · [See how asset inventory works](https://www.lindos.cn/en/solutions/facilities.html)
 
-### Working Thesis
+### I asked for one more slide. What happened to the other 200?
 
-- **Physical World × AI**: Bridging real-world operational sites and organizational workflows that still sit outside digital systems.
-- **Headless & CLI-First**: Deterministic software moves headless; CLIs and structured protocols become the primary interface for human-to-agent and agent-to-agent orchestration.
-- **One-Person Leverage**: Rebuilding the human–agent workspace to push what one person and a team of AI can ship in production.
+I worked with AI agents to build a workshop deck as a website. One day I wanted to insert a question at slide 4. That took the deck from 200 slides to 201.
 
----
+I used a script to line up the two versions, skip the new slide, and compare the rest in pairs. **Only the page numbers had changed.**
 
-### Reach Me
+At [FyroLab](https://fyrolab.com/), I work with teams to build apps around problems they encounter on the job. Before we start, I like to ask, “How will we know it works?”
 
-- Personal site & WeChat QR: **[xleon.space/en](https://xleon.space/en/)**
-- FyroLab: **[fyrolab.com](https://fyrolab.com)** · LINDOS: **[lindos.cn](https://www.lindos.cn)**
+[Inside a hands-on workshop](https://fyrolab.com/enterprise/hackathon/) · [Measuring the time AI actually saves](https://fyrolab.com/insights/reporting-ai-progress/) (both in Chinese)
+
+### Find me
+
+I share experiments on **Leon's Lens (力扬有数)** on WeChat Channels. I also work on [Hi, Token](https://hitk.ai/), an API gateway for applications that use multiple AI models.
+
+[Website & WeChat](https://xleon.space/en/) · [X @LeonXiong222](https://x.com/LeonXiong222) · [LinkedIn](https://www.linkedin.com/in/leonlindos/)

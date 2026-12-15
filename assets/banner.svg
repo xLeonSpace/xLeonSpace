@@ -19,7 +19,6 @@
 
   <!-- Top HUD bar -->
   <text x="64" y="46" class="ink3 mono" font-size="13" letter-spacing="0.08em">xleon.space</text>
-  <text x="1136" y="46" class="ink3 mono" font-size="13" letter-spacing="0.06em" text-anchor="end">SHENZHEN · HONG KONG</text>
   <line class="rule" x1="64" y1="64" x2="1136" y2="64" />
 
   <!-- Primary Display Title -->
